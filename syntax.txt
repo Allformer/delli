@@ -1,0 +1,24 @@
+;printing:
+;print("[flags]string [flags]foo [flags]bar")!
+;flags: 
+;	"-n: x" - x is number of strings flag applies to
+;	"-c: [t][x]" - colors. t is type (rgb, hex), x is value. if "{x}" is provided, 
+;				it will use function or variable of that name, if valid
+;	"-s:x" - x is separator. for example, s:"-" will produce "string-foo-bar"
+;	"-a:x" - x is allignment (ljust, rjust, center)
+;	"-l:x" - x is number of newlines
+;
+;
+;functions: funk foo(x, y)
+;	arguments: x and y can be int or string. 
+;	declaring "int x, str y" only allows those data types to be used
+;	first parenthesis after funk [name] is assumed to be args
+;	end of function: "stop" if returns no values, "return [expression]" elsewhere
+;
+; more TBA
+;
+;
+;
+;
+;
+;

@@ -1,0 +1,5 @@
+funk main():
+	print("Hello, World")!
+	stop!
+
+;this is a comment
